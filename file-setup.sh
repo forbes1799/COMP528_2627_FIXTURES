@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Directory containing extracted submissions
-submission_dir="/users/forbes/private/Assignments/528/25-26/ass1/marking1/codegrade_slurm_runner/submissions/extracted"
+submission_dir="/users/bkeetch/scratch/codegrade_slurm_runner/submissions/extracted"
 curr_dir=$(pwd)
 
 
